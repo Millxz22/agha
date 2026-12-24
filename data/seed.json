@@ -1,0 +1,1456 @@
+{
+ "settings": {
+  "siteName": "AGHA NL",
+  "tagline": "AGHA NL DIGITAL STORE adalah toko topup, files, dan access game terpercaya #1 di Indonesia. Proses cepat, 100% aman, dan harga terbaik dengan support 24 jam.",
+  "wa": "6283849423882",
+  "telegram": "https://t.me/AghaNL",
+  "instagram": "https://www.instagram.com/agha.nl12",
+  "youtube": "https://youtube.com/shorts/EQBM--1dZ8o?si=EcE0JZyYqx7BArH8",
+  "marquee": "TOP UP & FILES GAME TERMURAH, AMAN, DAN CEPAT!",
+  "banner": "/media/1794479243380-1001351799.webp",
+  "qris": "",
+  "qrisNote": "Scan kode QRIS di atas pakai e-wallet atau m-banking apa saja. Pembayaran diproses otomatis.",
+  "bankInfo": "",
+  "resellerPrice": 50000,
+  "resellerDiscount": 20
+ },
+ "categories": [
+  {
+   "slug": "freefire",
+   "label": "FREE FIRE"
+  },
+  {
+   "slug": "mlbb",
+   "label": "MOBILE LEGENDS"
+  },
+  {
+   "slug": "pubgm",
+   "label": "PUBG MOBILE"
+  },
+  {
+   "slug": "sertifikat",
+   "label": "SERTIFIKAT"
+  }
+ ],
+ "products": [
+  {
+   "id": "79836054-be01-4aeb-803f-869d3df4dd5e",
+   "name": "DRIP WIRE ANDRO / IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794479652099-1001375321.webp",
+   "sold": "2.911+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbE7GygH5JLunwTGtZ0i",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "DRIP WIRE ANDRO / IOS 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 3500,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP WIRE ANDRO / IOS 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP WIRE ANDRO / IOS 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP WIRE ANDRO / IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 15000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP WIRE ANDRO / IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 45000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP WIRE ANDRO / IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 100000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "1f396c03-85ff-4b85-bb21-ccbd4b5edb4d",
+   "name": "PHANTHOM ANDROID+ IOS",
+   "category": "apk-mod-no root",
+   "categories": [
+    "apk-mod-no root",
+    "ff-proxy-apkmod",
+    "freefire"
+   ],
+   "image": "/media/1794479765799-1001361035.webp",
+   "sold": "907+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbDhrQyB4hdWhGTb7O0m",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "PHANTHOM ANDROID+ IOS 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3200,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 14000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 18000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PHANTHOM ANDROID+ IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "443b9628-ed51-4274-866d-d40ee8831df5",
+   "name": "DELTA PROXY IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794479889926-1001375325.webp",
+   "sold": "0+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "DELTA PROXY IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 25000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DELTA PROXY IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 70000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DELTA PROXY IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "f1a9a847-39d1-4ddc-872f-0d9e1551e6af",
+   "name": "XREG APK MOD",
+   "category": "apk-mod-no root",
+   "categories": [
+    "apk-mod-no root",
+    "freefire"
+   ],
+   "image": "/media/1794480360242-1001361034.webp",
+   "sold": "1.462+ terjual",
+   "status": "maint",
+   "statusText": "Maintenance",
+   "channel": "https://whatsapp.com/channel/0029VbDbxPK0lwgtifwGx31p",
+   "maintenance": true,
+   "durations": [
+    {
+     "l": "XREG APK MOD 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "XREG APK MOD 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "XREG APK MOD 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 9000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "XREG APK MOD 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 13000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "XREG APK MOD 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 17000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "XREG APK MOD 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 30000,
+     "s": 0,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "b4c12c53-3147-45e1-843c-56dd4d9983a1",
+   "name": "DRIP CLINT ROOT",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794480664493-1001362311.webp",
+   "sold": "19+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbE7GygH5JLunwTGtZ0i",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "DRIP CLINT ROOT 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLINT ROOT 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 35000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLINT ROOT 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 100000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "c735247e-cf2a-42bf-aec3-3fba6b13222f",
+   "name": "DRIP CLIENT APK MOD",
+   "category": "apk-mod-no root",
+   "categories": [
+    "apk-mod-no root",
+    "freefire"
+   ],
+   "image": "/media/1794480699593-1001361048.webp",
+   "sold": "264+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbE7GygH5JLunwTGtZ0i",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "DRIP CLIENT APK MOD 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 3100,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLIENT APK MOD 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 5000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLIENT APK MOD 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLIENT APK MOD 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 25000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLIENT APK MOD 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 45000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLIENT APK MOD 15 HARI",
+     "d": 15,
+     "u": "d",
+     "p": 70000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "DRIP CLIENT APK MOD 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 100000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "f51dae1e-425e-4fe6-8a26-c24cdd0311ff",
+   "name": "FLURIOTE MLBB IOS",
+   "category": "ios-iphones-panel",
+   "categories": [
+    "ios-iphones-panel",
+    "mlbb"
+   ],
+   "image": "/media/1794480759290-1001362312.webp",
+   "sold": "0+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "FLURIOTE MLBB IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 60000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "FLURIOTE MLBB IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "FLURIOTE MLBB IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 270000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "e87e14c4-071d-4905-8cc5-cde5fd860483",
+   "name": "MIGUL IOS PRO",
+   "category": "ios-iphones-panel",
+   "categories": [
+    "ios-iphones-panel",
+    "freefire"
+   ],
+   "image": "/media/1794480730073-1001375356.webp",
+   "sold": "1+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "MIGUL IOS PRO 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MIGUL IOS PRO 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 80000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MIGUL IOS PRO 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 180000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "ccb492b2-b55c-4164-9526-2888b812e46f",
+   "name": "MIGUL IOS LITE",
+   "category": "ios-iphones-panel",
+   "categories": [
+    "ios-iphones-panel",
+    "freefire"
+   ],
+   "image": "/media/1794480635856-1001375355.webp",
+   "sold": "0+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "MIGUL IOS LITE 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 27000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MIGUL IOS LITE 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 70000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MIGUL IOS LITE 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 130000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "8a5f6913-8d93-436a-aaa2-f74ae64974ba",
+   "name": "BR MODS PC",
+   "category": "pc-panel",
+   "categories": [
+    "pc-panel",
+    "freefire"
+   ],
+   "image": "/media/1794480525393-1001361047.webp",
+   "sold": "3+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "BR MODS PC 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 15000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "BR MODS PC 10 HARI",
+     "d": 10,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "BR MODS PC 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "064bf004-7263-4d36-af16-6d4e508bbff2",
+   "name": "RAPID CORE ROOT",
+   "category": "root-android",
+   "categories": [
+    "root-android",
+    "freefire"
+   ],
+   "image": "/media/1794480493039-1001363748.webp",
+   "sold": "42+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbEFGuQEwEjnT9lYeX2l",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "RAPID CORE ROOT 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 4000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "RAPID CORE ROOT 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 20000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "RAPID CORE ROOT 14 HARI",
+     "d": 14,
+     "u": "d",
+     "p": 35000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "RAPID CORE ROOT 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 60000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "113b3213-9794-4f48-bd4c-a1a8476c4686",
+   "name": "HG CHEATS PROXY APKMOD",
+   "category": "ff-proxy-apkmod",
+   "categories": [
+    "ff-proxy-apkmod",
+    "freefire"
+   ],
+   "image": "/media/1794480453102-1001357646.webp",
+   "sold": "120+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbDdVWgKQuJFmAGd5r1C",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "HG CHEATS PROXY APKMOD 2 JAM",
+     "d": 2,
+     "u": "h",
+     "p": 2000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "HG CHEATS PROXY APKMOD 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "HG CHEATS PROXY APKMOD 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 15000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "HG CHEATS PROXY APKMOD 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "HG CHEATS PROXY APKMOD 10 HARI",
+     "d": 10,
+     "u": "d",
+     "p": 45000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "HG CHEATS PROXY APKMOD 15 HARI",
+     "d": 15,
+     "u": "d",
+     "p": 60000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "HG CHEATS PROXY APKMOD 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 85000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "ed19b9f4-18e6-445d-a661-66ddcb4898a2",
+   "name": "PRIME HOOK",
+   "category": "apk-mod-no root",
+   "categories": [
+    "apk-mod-no root",
+    "freefire"
+   ],
+   "image": "/media/1794480262974-1001361038.webp",
+   "sold": "11+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbDvAWS7NoZsQDKqFo3L",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "PRIME HOOK 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 12000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PRIME HOOK 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 25000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PRIME HOOK 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 45000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PRIME HOOK 10 HARI",
+     "d": 10,
+     "u": "d",
+     "p": 60000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "5d0a50b9-80a0-43a8-be1c-1ff02d8d6bd0",
+   "name": "ZREX NON ROOT + IOS",
+   "category": "apk-mod-no root",
+   "categories": [
+    "apk-mod-no root"
+   ],
+   "image": "/media/1794480401100-1001361036.webp",
+   "sold": "64+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbEIfC4E50Up45JaYl2K",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "ZREX NON ROOT + IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZREX NON ROOT + IOS 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 15000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZREX NON ROOT + IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "caeedb0b-5eab-4882-a726-947bb5138f56",
+   "name": "AIM HACK ANDROID & IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794480193617-1001369379.webp",
+   "sold": "259+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029Vb8x7jj9WtBxjImUnr0N",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "AIM HACK ANDROID & IOS 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3200,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 14000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 18000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "AIM HACK ANDROID & IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "82e4f147-9b51-4ac0-a5b8-a22a2467ebe9",
+   "name": "ZYRO PANEL ANDROID",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794479942177-1001370193.webp",
+   "sold": "66+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbDlE8OF1YlTKFhEyW0j",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "ZYRO PANEL ANDROID 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 14000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 18000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "ZYRO PANEL ANDROID 28 HARI",
+     "d": 28,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "83e67cbd-5fe3-43bc-8c3a-642038dc6ce5",
+   "name": "MYTH ANDROID & IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794479912124-1001374514.webp",
+   "sold": "22+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbE1jYl30LKQhi89Z132",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "MYTH ANDROID & IOS 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3100,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 10000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 14000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 18000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 30000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 14 HARI",
+     "d": 14,
+     "u": "d",
+     "p": 80000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "MYTH ANDROID & IOS 28 HARI",
+     "d": 28,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "973de615-31db-4cf7-94eb-9b386cf38641",
+   "name": "BR MODS APKMOD",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794479100482-1001374771.webp",
+   "sold": "21+ terjual",
+   "status": "out",
+   "statusText": "Habis",
+   "channel": "https://whatsapp.com/channel/0029VbDiQQH89inhUecGam0d",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "BR MODS APKMOD 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 13000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "BR MODS APKMOD 10 HARI",
+     "d": 10,
+     "u": "d",
+     "p": 35000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "BR MODS APKMOD 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 135000,
+     "s": 0,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "a6a9cccb-a039-42c1-aaee-71f574c59efb",
+   "name": "REZZX ANDROID & IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1794721840928-1001377273.webp",
+   "sold": "1.815+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029Vb94uV70gcfK2WajML2D",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "REZZX ANDROID & IOS 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3200,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 2 JAM",
+     "d": 2,
+     "u": "h",
+     "p": 4100,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 11000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 16000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 22000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 40000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 80000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "REZZX ANDROID & IOS 10 HARI",
+     "d": 10,
+     "u": "d",
+     "p": 90000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "1ba6406d-d458-47f5-b074-a03d3c6812d4",
+   "name": "WOLF- CHEATS APKMOD",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1796117372280-1001397762.webp",
+   "sold": "65+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbDdVWgKQuJFmAGd5r1C",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "WOLF- CHEATS APKMOD 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 12000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "WOLF- CHEATS APKMOD 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 20000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "WOLF- CHEATS APKMOD 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 35000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "WOLF- CHEATS APKMOD 10 HARI",
+     "d": 10,
+     "u": "d",
+     "p": 45000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "WOLF- CHEATS APKMOD 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 100000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "d1e1de64-b4f7-4790-a97e-f88243cb972f",
+   "name": "FLUORITE MAGIC ONE",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire",
+    "sertifikat"
+   ],
+   "image": "/media/1796295747289-1001400532.webp",
+   "sold": "0+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029Vb9v83c59PwR3Lht7i2z",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "FLUORITE MAGIC ONE 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 45000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "FLUORITE MAGIC ONE 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 100000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "FLUORITE MAGIC ONE 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 250000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "e5330ce6-f2ac-42df-a5b4-24f0fb5e5a23",
+   "name": "PATO ORANGE APKMOD",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1796966185529-1001413980.webp",
+   "sold": "0+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbE0ewEGufIp4fju9X0h",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "PATO ORANGE APKMOD 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 25000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PATO ORANGE APKMOD 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 35000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "PATO ORANGE APKMOD 15 HARI",
+     "d": 15,
+     "u": "d",
+     "p": 80000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "bf29da6e-264b-4da3-b2f3-956a1c1e3868",
+   "name": "LEGENDWIRE ANDROID + IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire"
+   ],
+   "image": "/media/1797502452593-1001422582.webp",
+   "sold": "28+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029VbEI6hB8fewzNcuC941g",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 1 JAM",
+     "d": 1,
+     "u": "h",
+     "p": 3200,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 3 JAM",
+     "d": 3,
+     "u": "h",
+     "p": 6000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 6 JAM",
+     "d": 6,
+     "u": "h",
+     "p": 10000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 12 JAM",
+     "d": 12,
+     "u": "h",
+     "p": 14000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 18000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 3 HARI",
+     "d": 3,
+     "u": "d",
+     "p": 30000,
+     "s": 0,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "LEGENDWIRE ANDROID + IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 150000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  },
+  {
+   "id": "46c819a2-b77c-4083-aa4d-7a229b036032",
+   "name": "XII TEAM IOS",
+   "category": "FREE FIRE",
+   "categories": [
+    "freefire",
+    "sertifikat"
+   ],
+   "image": "/media/1797963349100-1001429934.webp",
+   "sold": "0+ terjual",
+   "status": "online",
+   "statusText": "Tersedia",
+   "channel": "https://whatsapp.com/channel/0029Vb9VjYH3wtb4zETMw43L",
+   "maintenance": false,
+   "durations": [
+    {
+     "l": "XII TEAM IOS 1 HARI",
+     "d": 1,
+     "u": "d",
+     "p": 50000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "XII TEAM IOS 7 HARI",
+     "d": 7,
+     "u": "d",
+     "p": 160000,
+     "s": 20,
+     "k": 0
+    },
+    {
+     "l": "XII TEAM IOS 30 HARI",
+     "d": 30,
+     "u": "d",
+     "p": 350000,
+     "s": 20,
+     "k": 0
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "id": "r1",
+   "name": "riwan",
+   "rating": 4,
+   "text": "Gacorr min web nya udah di update ya",
+   "time": "2 bulan lalu",
+   "product": "XREG APK MOD"
+  },
+  {
+   "id": "r2",
+   "name": "Rudi",
+   "rating": 5,
+   "text": "Mantap fast respon",
+   "time": "2 bulan lalu",
+   "product": "XREG APK MOD"
+  },
+  {
+   "id": "r3",
+   "name": "Rel",
+   "rating": 2,
+   "text": "Gg",
+   "time": "2 bulan lalu",
+   "product": "SILENT CHEAT PROXY"
+  },
+  {
+   "id": "r4",
+   "name": "Ata",
+   "rating": 5,
+   "text": "Cara cek kode pemesanan nya gmana",
+   "time": "2 bulan lalu",
+   "product": "XREG APK MOD"
+  }
+ ],
+ "vouchers": [
+  {
+   "code": "AGHA10",
+   "type": "percent",
+   "value": 10,
+   "min": 5000,
+   "active": true
+  }
+ ],
+ "users": [],
+ "orders": [],
+ "nextSeq": 1000
+}

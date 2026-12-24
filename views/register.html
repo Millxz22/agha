@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <script>
+      /* Tema: gelap = default. Dibaca sebelum render supaya tidak ada flash. */
+      try { document.documentElement.setAttribute('data-theme', localStorage.getItem('agnl-theme') === 'light' ? 'light' : 'dark'); } catch (e) {}
+      /* Status login = petunjuk UI dari cookie 'agu' (bukan keamanan; server tetap cek sesi). Dengan begini HTML sama untuk semua orang -> bisa di-cache CDN. */
+      try { var m = document.cookie.match(/(?:^|; )agu=([^;]*)/), a = m ? JSON.parse(decodeURIComponent(m[1])) : null; document.documentElement.setAttribute('data-auth', a ? (a.a ? 'admin' : 'user') : 'guest'); if (a && a.r) document.documentElement.setAttribute('data-reseller', '1'); } catch (e) { document.documentElement.setAttribute('data-auth', 'guest'); }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>AGHA NL</title>
+    <meta name="description" content="AGHA NL DIGITAL STORE adalah toko topup, files, dan access game terpercaya #1 di Indonesia. Proses cepat, 100% aman, dan harga terbaik dengan support 24 jam.">
+    <!-- SEO (diminta client 22 Agu 2026, target keyword "topup mod ff" dkk) -->
+    <meta name="keywords" content="agha nl, topup mod ff, key mod ff, cheat free fire, mod menu ff, topup mod game, jual key cheat, mod aplikasi premium, topup mod mobile legends">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://agha.nlstoreshop.my.id">
+    <!-- Open Graph (preview link WhatsApp/Telegram/Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AGHA NL">
+    <meta property="og:title" content="AGHA NL">
+    <meta property="og:description" content="AGHA NL DIGITAL STORE adalah toko topup, files, dan access game terpercaya #1 di Indonesia. Proses cepat, 100% aman, dan harga terbaik dengan support 24 jam.">
+    <meta property="og:image" content="https://agha.nlstoreshop.my.id/uploads/logo-main.png">
+    <meta property="og:url" content="https://agha.nlstoreshop.my.id">
+    <meta property="og:locale" content="id_ID">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="AGHA NL">
+    <meta name="twitter:description" content="AGHA NL DIGITAL STORE adalah toko topup, files, dan access game terpercaya #1 di Indonesia. Proses cepat, 100% aman, dan harga terbaik dengan support 24 jam.">
+    <meta name="twitter:image" content="https://agha.nlstoreshop.my.id/uploads/logo-main.png">
+    <meta name="theme-color" content="#08080b">
+    <link rel="icon" type="image/png" href="/uploads/logo-main.png">
+    <link rel="apple-touch-icon" href="/uploads/logo-main.png">
+    <link rel="preload" href="/css/tailwind.css?v=665a6abe" as="style">
+    <link rel="stylesheet" href="/css/tailwind.css?v=665a6abe">
+    <link rel="stylesheet" href="/css/app.css?v=665a6abe">
+    <script src="/js/icons.js?v=665a6abe" defer></script>
+    
+    <style>:root{--accent:#dc2626;}</style>
+</head>
+<body>
+    <script src="/js/layout.js?v=665a6abe"></script>
+    <div id="toast-container"></div>
+    <div id="purchase-notif-container"></div>
+
+    
+<header class="ag-header">
+  <div class="ag-header-in">
+    <button type="button" class="ag-icon-btn ag-burger" onclick="openMenu()" aria-label="Buka menu"><iconify-icon icon="mdi:menu"></iconify-icon></button>
+    <a href="/" class="ag-brand" aria-label="AGHA NL">
+      <img class="ag-logo" src="/uploads/logo-main.png" alt="" width="34" height="34">
+      
+<img src="/uploads/logo-text.png" alt="AGHA NL" style="height:calc(15px * 2.3);width:auto;object-fit:contain;display:block;flex-shrink:0;">
+
+    </a>
+
+    <nav class="ag-nav" aria-label="Menu utama">
+      <a href="/" class="">BERANDA</a>
+      <a href="/invoice" class="">CEK PESANAN</a>
+      <a href="/informasi" class="">INFORMASI</a>
+      <a href="/reseller" class="">RESELLER</a>
+    </nav>
+
+    <div class="ag-actions">
+      <button type="button" class="ag-icon-btn" onclick="openSearch()" aria-label="Cari"><iconify-icon icon="mdi:magnify"></iconify-icon></button>
+      <a href="/dashboard" id="agAccountLink" class="ag-icon-btn ag-user-only" aria-label="Akun"><iconify-icon icon="mdi:account"></iconify-icon></a>
+      <a href="/login" onclick="return agAuth('login')" class="ag-btn-sm ag-guest-only">Masuk</a>
+      <a href="/register" onclick="return agAuth('register')" class="ag-btn-sm solid ag-guest-only">Daftar</a>
+    </div>
+  </div>
+</header>
+
+    <div class="ag-spacer"></div>
+
+    
+
+<style>
+    /* FIX (dark mode, 23 Agu 2026): sama seperti login.ejs -- override
+       class Tailwind text-zinc-*/bg-white hardcode. */
+    .text-zinc-400, .text-zinc-500, .text-zinc-600 { color: var(--text-2) !important; }
+    .text-zinc-700, .text-zinc-800 { color: var(--text-1) !important; }
+    .border-zinc-200 { border-color: var(--border) !important; }</style>
+
+<script>
+if (typeof window !== 'undefined') {
+  document.body.classList.add('auth-page');
+  window.addEventListener('load', () => document.body.classList.add('auth-page'));
+}
+</script>
+
+<div class="min-h-[70vh] flex items-center justify-center px-4 py-10" style="background:var(--bg-main);">
+    <div class="w-full max-w-md">
+        <div class="text-center mb-8">
+            
+            <img src="/uploads/logo-main.png" alt="Logo" class="h-14 w-auto mx-auto mb-4" style="object-fit:contain;">
+            
+            <h1 style="font-family:'Inter',sans-serif;font-weight:900;font-size:20px;color:var(--text-1);letter-spacing:.01em;margin-bottom:8px;">AGHA NL</h1>
+            <p class="text-sm" style="color:var(--text-3);">Buat akun baru</p>
+        </div>
+
+        <div class="card rounded-xl overflow-hidden">
+            <div class="p-6">
+                
+
+                <form method="POST" action="/register" class="space-y-4" onsubmit="return validateRegister(event)">
+                    {{REGISTER_ERROR}}
+                    <div>
+                        <label class="block text-xs font-semibold text-zinc-400 mb-2">Username</label>
+                        <div class="relative">
+                            <iconify-icon icon="mdi:account" class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm text-zinc-500"></iconify-icon>
+                            <input type="text" name="username" required class="form-input pl-11" placeholder="Pilih username" pattern="[a-zA-Z0-9]+" minlength="4" maxlength="20" autofocus>
+                        </div>
+                        <p class="text-[10px] text-zinc-600 mt-1 ml-1">Minimal 4 karakter, hanya huruf dan angka</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-zinc-400 mb-2">No. WhatsApp</label>
+                        <div class="relative">
+                            <iconify-icon icon="mdi:whatsapp" class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm text-green-500"></iconify-icon>
+                            <input type="tel" name="wa" required class="form-input pl-11" placeholder="08xxxxxxxxxx" pattern="[0-9]+" maxlength="15">
+                        </div>
+                        <p class="text-[10px] text-zinc-600 mt-1 ml-1">Format: 08xxx atau 628xxx</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-zinc-400 mb-2">Password</label>
+                        <div class="relative">
+                            <iconify-icon icon="mdi:lock" class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm text-zinc-500"></iconify-icon>
+                            <input type="password" name="password" id="reg-password" required class="form-input pl-11 pr-10" placeholder="Buat password" minlength="8" maxlength="30">
+                            <button type="button" onclick="togglePass('reg-password','reg-eye')" class="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-500 hover:text-zinc-700">
+                                <iconify-icon icon="mdi:eye-outline" id="reg-eye" class="text-base"></iconify-icon>
+                            </button>
+                        </div>
+                        <p class="text-[10px] text-zinc-600 mt-1 ml-1">Minimal 8 karakter, kombinasi huruf & angka</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-zinc-400 mb-2">Konfirmasi Password</label>
+                        <div class="relative">
+                            <iconify-icon icon="mdi:lock-check" class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm text-zinc-500"></iconify-icon>
+                            <input type="password" id="reg-confirm" name="confirmPassword" required class="form-input pl-11 pr-10" placeholder="Ulangi password">
+                            <button type="button" onclick="togglePass('reg-confirm','reg-eye2')" class="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-500 hover:text-zinc-700">
+                                <iconify-icon icon="mdi:eye-outline" id="reg-eye2" class="text-base"></iconify-icon>
+                            </button>
+                        </div>
+                        <p id="confirm-msg" class="text-[10px] mt-1 ml-1 hidden"></p>
+                    </div>
+
+                    <button type="submit" class="w-full py-2.5 rounded-lg text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md shadow-emerald-500/20" style="background:#dc2626;">
+                        <iconify-icon icon="mdi:account-check" class="text-base"></iconify-icon>
+                        <span>Daftar Sekarang</span>
+                    </button>
+                </form>
+
+                
+
+                <div class="mt-6 text-center">
+                    <p class="text-xs text-zinc-500">
+                        Sudah punya akun?
+                        <a href="/login" class="text-red-400 hover:text-red-300 font-semibold">Masuk di sini</a>
+                    </p>
+                </div>
+
+                <div class="mt-4 text-center">
+                    <a href="/" class="text-xs text-zinc-600 hover:text-zinc-400 transition-colors">
+                        <iconify-icon icon="mdi:arrow-left" class="text-xs"></iconify-icon> Kembali ke Beranda
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function togglePass(inputId, iconId) {
+    const input = document.getElementById(inputId);
+    const icon = document.getElementById(iconId);
+    if (input.type === 'password') {
+        input.type = 'text';
+        icon.setAttribute('icon', 'mdi:eye-off-outline');
+    } else {
+        input.type = 'password';
+        icon.setAttribute('icon', 'mdi:eye-outline');
+    }
+}
+
+document.getElementById('reg-confirm').addEventListener('input', function() {
+    const pw = document.getElementById('reg-password').value;
+    const msg = document.getElementById('confirm-msg');
+    if (!this.value) { msg.className = 'text-[10px] mt-1 ml-1 hidden'; return; }
+    if (this.value === pw) {
+        msg.textContent = 'Password cocok';
+        msg.className = 'text-[10px] mt-1 ml-1 text-emerald-400';
+    } else {
+        msg.textContent = 'Password tidak cocok';
+        msg.className = 'text-[10px] mt-1 ml-1 text-red-400';
+    }
+});
+
+function validateRegister(e) {
+    const pw = document.getElementById('reg-password').value;
+    const confirm = document.getElementById('reg-confirm').value;
+    if (pw !== confirm) {
+        e.preventDefault();
+        document.getElementById('confirm-msg').textContent = 'Password tidak cocok';
+        document.getElementById('confirm-msg').className = 'text-[10px] mt-1 ml-1 text-red-400';
+        return false;
+    }
+    return true;
+}
+</script>
+
+
+    
+<footer class="ag-footer">
+  <div class="ag-wrap">
+    <h4>METODE PEMBAYARAN</h4>
+    <div class="ag-pay">
+      
+        <span class="ag-pay-badge">QRIS</span><span class="ag-pay-badge">TRANSFER BANK</span><span class="ag-pay-badge">E-WALLET</span>
+      
+    </div>
+
+    <div class="cols">
+      <div>
+        <a href="/" class="ag-brand">
+          <img class="ag-logo" src="/uploads/logo-main.png" alt="" width="34" height="34" loading="lazy">
+          
+<img src="/uploads/logo-text.png" alt="AGHA NL" style="height:calc(15px * 2.3);width:auto;object-fit:contain;display:block;flex-shrink:0;">
+
+        </a>
+        <p class="about">AGHA NL DIGITAL STORE adalah toko topup, files, dan access game terpercaya #1 di Indonesia. Proses cepat, 100% aman, dan harga terbaik dengan support 24 jam.</p>
+      </div>
+      <div>
+        <h4>LAYANAN</h4>
+        <div class="links">
+          <a href="/">Beranda</a>
+          <a href="/invoice">Lacak Pesanan</a>
+          <a href="/activate-key">Aktivasi Key</a>
+          <a href="/reseller">Jadi Reseller</a>
+        </div>
+      </div>
+      <div>
+        <h4>BANTUAN</h4>
+        <div class="links">
+          <a href="/informasi?tab=syarat">Syarat Ketentuan</a>
+          <a href="/informasi?tab=faq">FAQ</a>
+          <a href="/informasi?tab=cara-beli">Cara Beli</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <h4 style="margin-top:22px;">JOIN OUR COMMUNITY</h4>
+    <div class="ag-pills">
+      <a class="ag-pill" href="https://wa.me/6283849423882" target="_blank" rel="noopener"><i class="wa"><iconify-icon icon="mdi:whatsapp"></iconify-icon></i>WHATSAPP</a>
+      <a class="ag-pill" href="https://t.me/AghaNL" target="_blank" rel="noopener"><i class="tg"><iconify-icon icon="mdi:telegram"></iconify-icon></i>TELEGRAM</a>
+      <a class="ag-pill" href="https://www.instagram.com/agha.nl12" target="_blank" rel="noopener"><i class="ig"><iconify-icon icon="mdi:instagram"></iconify-icon></i>INSTAGRAM</a>
+      
+    </div>
+    
+
+    <div class="bottom">
+      <div class="ag-secure"><iconify-icon icon="mdi:shield-check-outline"></iconify-icon> SYSTEM SECURED | PEMBAYARAN AMAN | VERIFIED</div>
+      <div>&copy; 2026 <b>AGHA NL</b>. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+    
+<!-- ══ SEARCH PANEL ══ -->
+<div id="search-panel" class="fixed inset-0 flex-col" style="display:none;background:var(--bg-main);z-index:8000;">
+  <div class="ag-panel-head">
+    <button onclick="closeSearch()" class="ag-icon-btn" aria-label="Kembali"><iconify-icon icon="mdi:arrow-left"></iconify-icon></button>
+    <input type="text" id="searchInput" placeholder="Cari produk..." class="hm-input" oninput="doSearch(this.value)" style="flex:1;">
+  </div>
+  <div id="searchResults" class="flex-1 overflow-y-auto p-4">
+    <div class="text-center py-16" style="color:var(--text-3);"><p class="text-sm">Ketik untuk mencari produk...</p></div>
+  </div>
+</div>
+
+<!-- ══ CART PANEL ══ -->
+<div id="cart-panel" class="fixed inset-0" style="display:none;z-index:8000;">
+  <div onclick="closeCart()" class="absolute inset-0" style="background:rgba(0,0,0,.7);"></div>
+  <div class="modal-sheet absolute bottom-0 left-0 right-0">
+    <div class="ag-panel-head" style="position:sticky;top:0;background:var(--bg-card);">
+      <h3 style="margin:0;flex:1;font-size:14px;font-weight:900;">Keranjang</h3>
+      <button onclick="closeCart()" class="ag-icon-btn" aria-label="Tutup"><iconify-icon icon="mdi:close"></iconify-icon></button>
+    </div>
+    <div id="cartItems" class="p-4 space-y-3"></div>
+  </div>
+</div>
+
+<!-- ══ TRACK PANEL ══ -->
+<div id="track-panel" class="fixed inset-0 hidden" style="z-index:8000;">
+  <div class="absolute inset-0" style="background:rgba(0,0,0,.7);" onclick="closeTrack()"></div>
+  <div class="modal-sheet absolute bottom-0 left-0 right-0 p-5">
+    <div class="flex items-center justify-between mb-4">
+      <h3 style="margin:0;font-size:14px;font-weight:900;">Lacak Pesanan</h3>
+      <button onclick="closeTrack()" class="ag-icon-btn" aria-label="Tutup"><iconify-icon icon="mdi:close"></iconify-icon></button>
+    </div>
+    <div class="space-y-3">
+      <input type="text" id="trackCode" placeholder="FX-XXXX-XXXX" class="hm-input font-mono uppercase tracking-widest" maxlength="60" autocomplete="off" autocapitalize="characters" spellcheck="false" oninput="this.value=this.value.toUpperCase()">
+      <button onclick="doTrack()" class="btn btn-primary w-full py-2.5 text-sm"><iconify-icon icon="mdi:magnify"></iconify-icon> Cek Status</button>
+      <div id="trackResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MENU DRAWER (side menu ala ThanHub) ══ -->
+<div id="menu-drawer" class="fixed inset-0" style="display:none;z-index:8000;">
+  <div onclick="closeMenu()" class="absolute inset-0 ag-backdrop"></div>
+  <aside class="side-drawer" id="menu-drawer-content" aria-label="Menu utama">
+    <div class="ag-menu-head">
+      <div class="ag-menu-title">
+        <img class="ag-logo" src="/uploads/logo-main.png" alt="" width="34" height="34" style="height:34px;width:34px;object-fit:contain;border-radius:10px;">
+        <span>MENU <span style="color:var(--accent-bright)">UTAMA</span></span>
+      </div>
+      <button onclick="closeMenu()" class="ag-icon-btn" aria-label="Tutup menu"><iconify-icon icon="mdi:close"></iconify-icon></button>
+    </div>
+
+    <div class="ag-account ag-user-only">
+      <input type="file" id="avatarInput" accept="image/jpeg,image/png,image/webp" class="hidden" onchange="uploadAvatar(this)">
+      <div class="avatar-wrap ag-nonadmin-only" onclick="document.getElementById('avatarInput').click()">
+        <div id="profilePhotoWrap" style="width:44px;height:44px;border-radius:50%;overflow:hidden;border:1.5px solid var(--accent-50);flex-shrink:0;">
+          <div class="ag-avatar" id="agMenuAvatar" style="width:100%;height:100%;border-radius:0;">?</div>
+        </div>
+        <div class="avatar-overlay"><iconify-icon icon="mdi:camera" style="color:#fff;font-size:14px;"></iconify-icon></div>
+      </div>
+      <div style="flex:1;min-width:0;">
+        <div id="agMenuName" style="font-size:13px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></div>
+        <div id="agMenuRole" style="font-size:10.5px;color:var(--text-3);">Member</div>
+      </div>
+      <a href="/logout" onclick="doLogout(event)" class="ag-icon-btn" aria-label="Keluar" style="color:var(--red);"><iconify-icon icon="mdi:logout"></iconify-icon></a>
+    </div>
+    <div class="ag-guest-only" style="display:flex;gap:8px;padding:14px 16px;">
+      <a href="/login" onclick="closeMenu();return agAuth('login')" class="ag-btn-sm" style="flex:1;text-align:center;padding:11px;">Masuk</a>
+      <a href="/register" onclick="closeMenu();return agAuth('register')" class="ag-btn-sm solid" style="flex:1;text-align:center;padding:11px;">Daftar</a>
+    </div>
+
+    <nav class="ag-menu-links">
+      <a href="/" class="ag-menu-link" onclick="closeMenu()"><iconify-icon class="lead" icon="mdi:home-variant"></iconify-icon><span class="grow">Beranda</span></a>
+      <a href="/invoice" class="ag-menu-link" onclick="closeMenu()"><iconify-icon class="lead" icon="mdi:package-variant-closed"></iconify-icon><span class="grow">Cek Pesanan<small>Lacak status &amp; key</small></span></a>
+      <a href="/informasi" class="ag-menu-link" onclick="closeMenu()"><iconify-icon class="lead" icon="mdi:help-circle-outline"></iconify-icon><span class="grow">FAQ &amp; Informasi<small>Cara beli, syarat, pertanyaan umum</small></span></a>
+      <a href="/activate-key" class="ag-menu-link" onclick="closeMenu()"><iconify-icon class="lead" icon="mdi:key"></iconify-icon><span class="grow">Aktivasi Key</span></a>
+      <a href="/dashboard" class="ag-menu-link ag-nonadmin-only ag-user-only" onclick="closeMenu()"><iconify-icon class="lead" icon="mdi:view-dashboard"></iconify-icon><span class="grow">Dashboard</span></a>
+      
+      <a href="/reseller" class="ag-menu-link ag-nonadmin-only" onclick="closeMenu()"><iconify-icon class="lead" icon="mdi:crown"></iconify-icon><span class="grow ag-res-label">Jadi Reseller VIP</span><span class="ag-chip-vip ag-reseller-only">AKTIF</span></a>
+      
+      <a href="/admin" class="ag-menu-link ag-admin-only" onclick="closeMenu()" style="color:var(--accent-bright);"><iconify-icon class="lead" icon="mdi:shield-crown"></iconify-icon><span class="grow">Admin Panel</span></a>
+    </nav>
+
+    
+    <div class="ag-menu-section">KOMUNITAS &amp; SOSIAL</div>
+    <nav class="ag-menu-links">
+      <a href="https://wa.me/6283849423882" target="_blank" rel="noopener" class="ag-menu-link"><iconify-icon class="lead" icon="mdi:whatsapp" style="color:var(--brand-wa);"></iconify-icon><span class="grow">WhatsApp CS</span></a>
+      <a href="https://whatsapp.com/channel/0029VanJ4kG5q08WMyBx0r1Z" target="_blank" rel="noopener" class="ag-menu-link"><iconify-icon class="lead" icon="mdi:broadcast" style="color:var(--brand-wa);"></iconify-icon><span class="grow">Saluran WA</span></a>
+      <a href="https://t.me/AghaNL" target="_blank" rel="noopener" class="ag-menu-link"><iconify-icon class="lead" icon="mdi:telegram" style="color:#2aa3ef;"></iconify-icon><span class="grow">Telegram</span></a>
+      <a href="https://www.instagram.com/agha.nl12" target="_blank" rel="noopener" class="ag-menu-link"><iconify-icon class="lead" icon="mdi:instagram" style="color:#e1306c;"></iconify-icon><span class="grow">Instagram</span></a>
+    </nav>
+    
+    <div style="padding:18px 16px 24px;text-align:center;font-size:10px;color:var(--text-3);">&copy; 2026 AGHA NL</div>
+  </aside>
+</div>
+
+    
+<div class="ag-fab">
+  
+    <a class="ag-fab-label" href="https://wa.me/6283849423882" target="_blank" rel="noopener"><small>REPORT MASALAH</small><b>Hubungi WA</b></a>
+    <a class="ag-fab-btn ag-fab-wa" href="https://wa.me/6283849423882" target="_blank" rel="noopener" aria-label="WhatsApp CS"><iconify-icon icon="mdi:whatsapp"></iconify-icon></a>
+  
+  <button type="button" class="ag-fab-btn ag-fab-theme" id="agThemeBtn" onclick="agToggleTheme()" aria-label="Ganti tema"><iconify-icon id="agThemeIcon" icon="mdi:white-balance-sunny"></iconify-icon></button>
+</div>
+
+
+</body>
+</html>

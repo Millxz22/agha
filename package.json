@@ -1,0 +1,16 @@
+{
+  "name": "aghanl-store",
+  "version": "1.0.0",
+  "description": "AGHA NL Digital Store - toko key & files game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.5.0"
+  }
+}

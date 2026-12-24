@@ -1,0 +1,74 @@
+<!-- ── FAQ ── -->
+  <div class="space-y-3" id="faqList">
+    
+    
+    <div class="rounded-xl overflow-hidden" style="background:var(--bg-section);border:1px solid var(--border)">
+      <button onclick="toggleFaq(0)" class="w-full flex items-center justify-between p-4 text-left">
+        <span class="text-sm font-bold text-zinc-900 pr-3">Apakah key yang dijual aman dari banned?</span>
+        <iconify-icon icon="mdi:chevron-down" id="faq-icon-0" class="text-zinc-500 flex-shrink-0 transition-transform"></iconify-icon>
+      </button>
+      <div id="faq-body-0" class="hidden px-4 pb-4">
+        <p class="text-xs text-zinc-400 leading-relaxed">Semua produk melalui proses testing sebelum dijual. Meski begitu, penggunaan mod/cheat selalu punya risiko dari sistem anti-cheat game yang terus update — pakai secukupnya dan sesuai panduan yang kami berikan.</p>
+      </div>
+    </div>
+    
+    <div class="rounded-xl overflow-hidden" style="background:var(--bg-section);border:1px solid var(--border)">
+      <button onclick="toggleFaq(1)" class="w-full flex items-center justify-between p-4 text-left">
+        <span class="text-sm font-bold text-zinc-900 pr-3">Berapa lama proses pengiriman key?</span>
+        <iconify-icon icon="mdi:chevron-down" id="faq-icon-1" class="text-zinc-500 flex-shrink-0 transition-transform"></iconify-icon>
+      </button>
+      <div id="faq-body-1" class="hidden px-4 pb-4">
+        <p class="text-xs text-zinc-400 leading-relaxed">Otomatis dan instan setelah pembayaran QRIS terkonfirmasi, biasanya di bawah 1 menit. Kalau lebih dari 5 menit belum masuk, hubungi kami via WhatsApp dengan menyertakan kode invoice.</p>
+      </div>
+    </div>
+    
+    <div class="rounded-xl overflow-hidden" style="background:var(--bg-section);border:1px solid var(--border)">
+      <button onclick="toggleFaq(2)" class="w-full flex items-center justify-between p-4 text-left">
+        <span class="text-sm font-bold text-zinc-900 pr-3">Key tidak bisa dipakai / error, bagaimana?</span>
+        <iconify-icon icon="mdi:chevron-down" id="faq-icon-2" class="text-zinc-500 flex-shrink-0 transition-transform"></iconify-icon>
+      </button>
+      <div id="faq-body-2" class="hidden px-4 pb-4">
+        <p class="text-xs text-zinc-400 leading-relaxed">Hubungi admin via WhatsApp dengan menyertakan kode invoice dan screenshot error. Tim kami akan bantu cek dan ganti key kalau memang terbukti bermasalah dari sisi kami.</p>
+      </div>
+    </div>
+    
+    <div class="rounded-xl overflow-hidden" style="background:var(--bg-section);border:1px solid var(--border)">
+      <button onclick="toggleFaq(3)" class="w-full flex items-center justify-between p-4 text-left">
+        <span class="text-sm font-bold text-zinc-900 pr-3">Bisa refund kalau berubah pikiran?</span>
+        <iconify-icon icon="mdi:chevron-down" id="faq-icon-3" class="text-zinc-500 flex-shrink-0 transition-transform"></iconify-icon>
+      </button>
+      <div id="faq-body-3" class="hidden px-4 pb-4">
+        <p class="text-xs text-zinc-400 leading-relaxed">Karena produk berupa key digital yang langsung aktif, refund hanya berlaku untuk key yang terbukti tidak berfungsi dari awal (bukan karena banned belakangan atau berubah pikiran).</p>
+      </div>
+    </div>
+    
+    <div class="rounded-xl overflow-hidden" style="background:var(--bg-section);border:1px solid var(--border)">
+      <button onclick="toggleFaq(4)" class="w-full flex items-center justify-between p-4 text-left">
+        <span class="text-sm font-bold text-zinc-900 pr-3">Bagaimana cara jadi reseller?</span>
+        <iconify-icon icon="mdi:chevron-down" id="faq-icon-4" class="text-zinc-500 flex-shrink-0 transition-transform"></iconify-icon>
+      </button>
+      <div id="faq-body-4" class="hidden px-4 pb-4">
+        <p class="text-xs text-zinc-400 leading-relaxed">Buka halaman Reseller dari menu, daftar sesuai syarat yang berlaku. Reseller dapat harga khusus lebih murah dari harga normal.</p>
+      </div>
+    </div>
+    
+    <div class="rounded-xl overflow-hidden" style="background:var(--bg-section);border:1px solid var(--border)">
+      <button onclick="toggleFaq(5)" class="w-full flex items-center justify-between p-4 text-left">
+        <span class="text-sm font-bold text-zinc-900 pr-3">Metode pembayaran apa saja yang didukung?</span>
+        <iconify-icon icon="mdi:chevron-down" id="faq-icon-5" class="text-zinc-500 flex-shrink-0 transition-transform"></iconify-icon>
+      </button>
+      <div id="faq-body-5" class="hidden px-4 pb-4">
+        <p class="text-xs text-zinc-400 leading-relaxed">QRIS — bisa dipakai lewat semua e-wallet (Gopay, OVO, Dana, ShopeePay, LinkAja) dan m-banking bank apapun yang mendukung QRIS.</p>
+      </div>
+    </div>
+    
+  </div>
+  <script>
+    function toggleFaq(i) {
+      const body = document.getElementById('faq-body-'+i);
+      const icon = document.getElementById('faq-icon-'+i);
+      const isOpen = !body.classList.contains('hidden');
+      body.classList.toggle('hidden');
+      icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+    }
+  </script>
